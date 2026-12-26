@@ -1,0 +1,498 @@
+
+.home-page {
+  width: 100%;
+  color: #26372b;
+  background: #fbfcf8;
+}
+
+.home-hero {
+  max-width: 1280px;
+  min-height: 570px;
+  margin: 0 auto;
+  padding: 65px 35px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 55px;
+}
+
+.home-hero-content {
+  max-width: 590px;
+}
+
+.home-eyebrow,
+.home-section-label {
+  color: #638b43;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.7px;
+}
+
+.home-hero h1 {
+  margin: 22px 0;
+  color: #203d29;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(42px, 5vw, 66px);
+  line-height: 1.13;
+}
+
+.home-hero h1 span {
+  color: #71964c;
+}
+
+.home-hero-content > p {
+  max-width: 510px;
+  color: #68766b;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.home-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 30px;
+}
+
+.home-primary-btn,
+.home-secondary-btn {
+  min-height: 49px;
+  padding: 0 23px;
+  border-radius: 7px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.home-primary-btn {
+  color: white;
+  background: #28643b;
+  border: 1px solid #28643b;
+}
+
+.home-primary-btn:hover {
+  background: #194b2b;
+  transform: translateY(-2px);
+}
+
+.home-secondary-btn {
+  color: #28643b;
+  background: transparent;
+  border: 1px solid #b9c9b5;
+}
+
+.home-secondary-btn:hover {
+  background: #edf3e9;
+}
+
+.home-trust-points {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 17px;
+  margin-top: 35px;
+  color: #627365;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.home-hero-visual {
+  position: relative;
+  padding: 12px;
+}
+
+.home-hero-image {
+  height: 420px;
+  overflow: hidden;
+  border-radius: 18px 75px 18px 18px;
+  background: #e5eddf;
+}
+
+.home-hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.home-floating-card {
+  position: absolute;
+  left: -20px;
+  bottom: 38px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 20px;
+  border-radius: 10px;
+  background: white;
+  box-shadow: 0 10px 35px rgba(34, 58, 38, 0.13);
+}
+
+.home-floating-icon {
+  font-size: 28px;
+}
+
+.home-floating-card strong,
+.home-floating-card small {
+  display: block;
+}
+
+.home-floating-card strong {
+  color: #294832;
+  font-size: 13px;
+}
+
+.home-floating-card small {
+  margin-top: 4px;
+  color: #829083;
+  font-size: 11px;
+}
+
+.home-categories,
+.home-featured {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 65px 35px;
+}
+
+.home-section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.home-section-heading h2,
+.home-benefits-intro h2 {
+  margin: 10px 0;
+  color: #25412d;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 34px;
+}
+
+.home-section-heading p,
+.home-benefits-intro p {
+  margin: 0;
+  color: #788579;
+  font-size: 14px;
+}
+
+.home-text-link {
+  padding: 10px 0;
+  color: #347044;
+  background: transparent;
+  border: none;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.home-category-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.home-category-card {
+  position: relative;
+  min-height: 175px;
+  padding: 24px;
+  text-align: left;
+  background: white;
+  border: 1px solid #e8ede4;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.home-category-card:hover {
+  border-color: #9bb88b;
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(38, 70, 43, 0.07);
+}
+
+.home-category-icon {
+  display: block;
+  margin-bottom: 15px;
+  font-size: 32px;
+}
+
+.home-category-card strong,
+.home-category-card small {
+  display: block;
+}
+
+.home-category-card strong {
+  color: #294832;
+  font-size: 16px;
+}
+
+.home-category-card small {
+  margin-top: 7px;
+  color: #879187;
+  font-size: 11px;
+}
+
+.home-category-arrow {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  color: #70934f;
+}
+
+.home-featured {
+  padding-top: 40px;
+}
+
+.home-product-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.home-product-card {
+  overflow: hidden;
+  background: white;
+  border: 1px solid #e9eee6;
+  border-radius: 12px;
+  transition: 0.2s ease;
+}
+
+.home-product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(38, 70, 43, 0.09);
+}
+
+.home-product-image {
+  height: 190px;
+  overflow: hidden;
+  background: #edf2e9;
+}
+
+.home-product-image .product-image {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+}
+
+.home-product-image .product-image img {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  object-fit: cover;
+}
+
+.home-product-info {
+  padding: 18px;
+}
+
+.home-product-category {
+  color: #73934f;
+  font-size: 10px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.home-product-info h3 {
+  margin: 9px 0 15px;
+  color: #2c4230;
+  font-size: 16px;
+}
+
+.home-product-bottom strong {
+  color: #28643b;
+  font-size: 19px;
+}
+
+.home-product-bottom span {
+  color: #899288;
+  font-size: 12px;
+}
+
+.home-add-btn {
+  width: 100%;
+  margin-top: 16px;
+  padding: 11px;
+  color: white;
+  background: #28643b;
+  border: none;
+  border-radius: 6px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.home-add-btn:hover {
+  background: #194b2b;
+}
+
+.home-empty-products {
+  padding: 45px 20px;
+  text-align: center;
+  background: white;
+  border: 1px dashed #cbd9c4;
+  border-radius: 12px;
+}
+
+.home-empty-products > span {
+  font-size: 35px;
+}
+
+.home-empty-products h3 {
+  color: #294832;
+}
+
+.home-empty-products p {
+  color: #829083;
+  font-size: 13px;
+}
+
+.home-benefits {
+  padding: 75px 35px;
+  background: #f0f4eb;
+}
+
+.home-benefits-intro {
+  max-width: 650px;
+  margin: 0 auto 35px;
+  text-align: center;
+}
+
+.home-benefit-grid {
+  max-width: 1180px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.home-benefit-card {
+  padding: 30px;
+  text-align: center;
+  background: white;
+  border: 1px solid #e6ede1;
+  border-radius: 12px;
+}
+
+.home-benefit-card > span {
+  font-size: 34px;
+}
+
+.home-benefit-card h3 {
+  color: #2b4932;
+  font-size: 17px;
+}
+
+.home-benefit-card p {
+  color: #7a877b;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.home-farmer-banner {
+  max-width: 1210px;
+  margin: 65px auto;
+  padding: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  color: white;
+  background: #285d38;
+  border-radius: 14px;
+}
+
+.home-farmer-banner span {
+  color: #c9dfb8;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.home-farmer-banner h2 {
+  margin: 10px 0;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 32px;
+}
+
+.home-farmer-banner p {
+  max-width: 570px;
+  margin-bottom: 0;
+  color: #dce8d8;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.home-farmer-banner button {
+  flex-shrink: 0;
+  padding: 15px 22px;
+  color: #285d38;
+  background: white;
+  border: none;
+  border-radius: 7px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+@media (max-width: 900px) {
+  .home-hero {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .home-hero-visual {
+    max-width: 650px;
+  }
+
+  .home-category-grid,
+  .home-product-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .home-hero {
+    padding: 45px 20px;
+  }
+
+  .home-hero-image {
+    height: 280px;
+  }
+
+  .home-floating-card {
+    left: 0;
+    bottom: 25px;
+  }
+
+  .home-trust-points {
+    flex-direction: column;
+    gap: 9px;
+  }
+
+  .home-categories,
+  .home-featured {
+    padding: 45px 20px;
+  }
+
+  .home-section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .home-section-heading h2,
+  .home-benefits-intro h2 {
+    font-size: 28px;
+  }
+
+  .home-category-grid,
+  .home-product-grid,
+  .home-benefit-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .home-farmer-banner {
+    margin: 35px 15px;
+    padding: 28px 22px;
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

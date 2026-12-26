@@ -1,0 +1,318 @@
+
+.farmer-dashboard {
+  min-height: 80vh;
+  padding: 45px 6%;
+  background: #f8faf6;
+  color: #26382b;
+}
+
+.farmer-dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+  margin-bottom: 35px;
+}
+
+.farmer-dashboard-eyebrow {
+  color: #719253;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.farmer-dashboard-header h1 {
+  font-size: 34px;
+  margin: 0 0 10px;
+  color: #244b31;
+  font-family: "Playfair Display", serif;
+}
+
+.farmer-dashboard-subtitle {
+  color: #7b887c;
+  font-size: 14px;
+  margin: 0;
+}
+
+.farmer-add-product-btn {
+  background: #28643b;
+  color: white;
+  border: none;
+  padding: 14px 22px;
+  border-radius: 9px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.farmer-add-product-btn:hover {
+  background: #194c2b;
+  transform: translateY(-2px);
+}
+
+.farmer-add-product-btn span {
+  font-size: 20px;
+  margin-right: 5px;
+}
+
+.farmer-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin-bottom: 45px;
+}
+
+.farmer-stat-card {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  border: 1px solid #e9eee7;
+  box-shadow: 0 4px 15px rgba(35, 70, 42, 0.04);
+}
+
+.farmer-stat-icon {
+  width: 52px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  font-size: 24px;
+}
+
+.green-icon {
+  background: #e7f3e8;
+}
+
+.yellow-icon {
+  background: #fff4d9;
+}
+
+.blue-icon {
+  background: #e6f0fa;
+}
+
+.farmer-stat-card p {
+  color: #899389;
+  font-size: 13px;
+  margin: 0 0 7px;
+}
+
+.farmer-stat-card h2 {
+  color: #244b31;
+  font-size: 24px;
+  margin: 0;
+}
+
+.farmer-products-section {
+  background: white;
+  border: 1px solid #e9eee7;
+  border-radius: 16px;
+  padding: 30px;
+}
+
+.farmer-section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 28px;
+}
+
+.farmer-section-heading h2 {
+  color: #244b31;
+  font-size: 23px;
+  margin: 0 0 7px;
+  font-family: "Playfair Display", serif;
+}
+
+.farmer-section-heading p {
+  color: #8a958a;
+  font-size: 13px;
+  margin: 0;
+}
+
+.farmer-view-products-btn {
+  background: #eef5ed;
+  color: #28643b;
+  border: none;
+  padding: 11px 15px;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.farmer-products-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.farmer-product-card {
+  border: 1px solid #edf0eb;
+  border-radius: 13px;
+  overflow: hidden;
+  background: white;
+  transition: 0.2s;
+}
+
+.farmer-product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(35, 70, 42, 0.09);
+}
+
+.farmer-product-image {
+  height: 180px;
+  background: #f2f5ee;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.farmer-product-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.farmer-image-placeholder {
+  font-size: 45px;
+}
+
+.farmer-product-content {
+  padding: 18px;
+}
+
+.farmer-product-category {
+  display: inline-block;
+  background: #eef5ed;
+  color: #64814c;
+  padding: 5px 9px;
+  border-radius: 5px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.farmer-product-content h3 {
+  color: #284a31;
+  font-size: 18px;
+  margin: 12px 0 18px;
+}
+
+.farmer-product-details {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  font-size: 13px;
+}
+
+.farmer-product-details span {
+  color: #899389;
+}
+
+.farmer-product-details strong {
+  color: #315d3b;
+}
+
+.farmer-product-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.farmer-product-actions button {
+  flex: 1;
+  padding: 10px;
+  border-radius: 7px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.farmer-edit-btn {
+  background: #eef5ed;
+  color: #28643b;
+  border: 1px solid #dce9da;
+}
+
+.farmer-delete-btn {
+  background: #fff0ed;
+  color: #c24d3e;
+  border: 1px solid #f5d9d3;
+}
+
+.farmer-empty-state {
+  text-align: center;
+  padding: 55px 20px;
+  background: #fbfcfa;
+  border: 1px dashed #d8e4d5;
+  border-radius: 12px;
+}
+
+.farmer-empty-icon {
+  font-size: 45px;
+  margin-bottom: 15px;
+}
+
+.farmer-empty-state h3 {
+  color: #315d3b;
+  margin-bottom: 8px;
+}
+
+.farmer-empty-state p {
+  color: #899389;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.farmer-empty-state button {
+  background: #28643b;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 20px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+@media (max-width: 900px) {
+  .farmer-products-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .farmer-stats-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .farmer-dashboard {
+    padding: 30px 5%;
+  }
+
+  .farmer-dashboard-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .farmer-dashboard-header h1 {
+    font-size: 27px;
+  }
+
+  .farmer-products-section {
+    padding: 18px;
+  }
+
+  .farmer-section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .farmer-products-grid {
+    grid-template-columns: 1fr;
+  }
+}
