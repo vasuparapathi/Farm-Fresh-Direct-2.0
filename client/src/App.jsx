@@ -15,8 +15,8 @@ import AdminDashboard from "./components/AdminDashboard/index.jsx";
 import Orders from "./components/Orders/index.jsx";
 import NotFound from "./components/NotFound/index.jsx";
 
-const API = "http://localhost:5000/api";
-const SERVER_URL = "http://localhost:5000";
+const API = "https://farm-fresh-direct-api-vasu-2.onrender.com/api";
+const SERVER_URL = "https://farm-fresh-direct-api-vasu-2.onrender.com";
 
 class App extends Component {
   constructor(props) {

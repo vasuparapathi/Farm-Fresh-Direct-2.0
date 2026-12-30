@@ -14,66 +14,85 @@ class ProductDetails extends Component {
 
     if (!product) {
       return (
-        <div className="product-details-empty">
+        <main className="product-details-empty">
           <h2>Product not found</h2>
           <button onClick={onBack}>Back to Products</button>
-        </div>
+        </main>
       );
     }
 
     const stock = Number(product.quantity || 0);
+    const farmerName =
+      typeof product.farmer === "object"
+        ? product.farmer?.name
+        : "Local Farmer";
 
     return (
       <main className="product-details-page">
         <div className="product-details-container">
+
           <button
             className="product-details-back"
             onClick={onBack}
           >
-            ← Back to Products
+            ← Continue shopping
           </button>
 
           <div className="product-details-layout">
-            <div className="product-details-image">
-              {renderProductImage
-                ? renderProductImage(product)
-                : <span>🥬</span>}
-            </div>
 
-            <div className="product-details-info">
-              <span className="product-details-category">
-                {product.category || "Farm Fresh"}
-              </span>
+            <section className="product-details-gallery">
+              <div className="product-details-image">
+                {renderProductImage
+                  ? renderProductImage(product)
+                  : <span className="product-image-placeholder">🥬</span>}
+              </div>
+              <div className="product-image-caption">
+                <span>🌿</span>
+                Fresh from local farms
+              </div>
+            </section>
 
-              <h1>{product.name}</h1>
+            <section className="product-details-info">
+              <div className="product-details-category">
+                {product.category || "Farm Fresh Produce"}
+              </div>
+
+              <div className="product-details-heading">
+                <h1>{product.name}</h1>
+                <span className="product-fresh-badge">
+                  Fresh produce
+                </span>
+              </div>
 
               <div className="product-details-price">
                 ₹{product.price}
                 <span> / unit</span>
               </div>
 
+              <div className="product-details-divider" />
+
               <p className="product-details-description">
                 {product.description ||
-                  "Fresh agricultural produce sourced directly from local farmers."}
+                  "Carefully sourced from local farms, bringing fresh agricultural produce directly to your home."}
               </p>
 
               <div className="product-details-stock">
-                <span className={stock > 0 ? "in-stock" : "out-stock"}>
-                  {stock > 0 ? "✓ In Stock" : "Out of Stock"}
-                </span>
+                <div>
+                  <span className={stock > 0 ? "in-stock-dot" : "out-stock-dot"} />
+                  <strong>
+                    {stock > 0 ? "Available" : "Currently unavailable"}
+                  </strong>
+                </div>
                 <span>{stock} units available</span>
               </div>
 
               {product.farmer && (
                 <div className="product-details-farmer">
-                  <span className="farmer-icon">👨‍🌾</span>
+                  <div className="farmer-avatar">👨‍🌾</div>
                   <div>
-                    <small>PRODUCED BY</small>
-                    <strong>
-                      {typeof product.farmer === "object"
-                        ? product.farmer.name
-                        : "Local Farmer"}
-                    </strong>
+                    <small>GROWN AND SUPPLIED BY</small>
+                    <strong>{farmerName}</strong>
+                    <span>Local farming partner</span>
                   </div>
                 </div>
               )}
@@ -84,7 +103,7 @@ class ProductDetails extends Component {
                   onClick={() => onAddToCart(product)}
                   disabled={stock <= 0}
                 >
-                  {stock <= 0 ? "Out of Stock" : "Add to Cart +"}
+                  {stock <= 0 ? "Out of Stock" : "Add to Cart  →"}
                 </button>
               )}
 
@@ -93,16 +112,17 @@ class ProductDetails extends Component {
                   className="product-details-add-btn"
                   onClick={() => this.props.onNavigate("login")}
                 >
-                  Login to Purchase
+                  Login to Purchase →
                 </button>
               )}
 
               <div className="product-details-benefits">
-                <span>🌱 Fresh farm produce</span>
-                <span>🤝 Direct farmer connection</span>
-                <span>✓ Quality-focused marketplace</span>
+                <div>✓ Direct farmer sourcing</div>
+                <div>✓ Fresh agricultural produce</div>
+                <div>✓ Supporting local communities</div>
               </div>
-            </div>
+
+            </section>
           </div>
         </div>
       </main>
